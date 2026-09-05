@@ -4,7 +4,12 @@ author: "alh"
 description: "a ble 65% keyboard"
 created_at: "2026-08-1"
 ---
+# Sept 3rd:
+I have settled on a 15x5 layout for a 65 keyboard, similar to a current one I own. 
+![alt_text](images/current.png)
 
+So guess what -- im not very smart and didn't realize the nicenano was somehow ALREADY in my symbols list. so i changed it. why doesnt it still work? well no. apparently the nice nano has extra pins that I forgot about on my symbol, that I also happen to need. 
+![alt_text](images/nicenanosch.png)
 # Sept 1st: it begins
 
 ok so ive had this dea for a whlie now and the idea is i wana build a 65? 60? % keyboard. i arleady have one thats custom, but i think it would be even cooler if i did the pcb myself (instead of shoving hotswap in it) cus assembleys boring. anyways, today i was scoping out the project. 
@@ -29,4 +34,5 @@ welp! well now im just going to hope that i wont need to add those pins to my pc
 
 anywyas checkout this elite crashout in my friends dms as i did everything in real time 
 ![alt_text](images/crashout.png)
+
 **Total time spent: 1 hour**
