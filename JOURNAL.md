@@ -4,12 +4,39 @@ author: "alh"
 description: "a ble 65% keyboard"
 created_at: "2026-08-1"
 ---
+# Dec 4th:
+so i forgot to journal for the 3 different times i decided i was going to reroute my keyboard (telling myself i would journal) so am not claming time for that. Long story short i moved stuff around a lot, moved the on off switch around a few times, and then ocasionally forgot that i needed mounting holes. Also swapped the switched for something smaller.
+[new switch](https://www.lcsc.com/product-detail/C393937.html?s_z=n_q_C393937&globalKeyword=C393937)
+
+also removed silkscreen to make it more clean 
+![alt_text](images/routed.png)
+
+**Total time spent: 0.5 hours**
+
+# Sept 4th:
+Annotated an image of my keyboard to plan out the matrix layout
+![alt_text](images/annotated.png)
+after doing matrix wiring (removing gaps and whatnot) i realized i need a switch because otherwise i cant turn the keyboard off (which causes battery drain)
+[switch from lcsc](https://www.lcsc.com/product-detail/C2884779.html?spm=wm.fly.bg.23.stp&lcsc_vid=RVQLVgZQFVALAVwDRwRbBlBUEVkMAwdfRVkMBQFRQVIxVlNeT1RYVl1TTlRYXjsOAxUeFF5JWBYZEEoKFBINSQcJGk4eFQsCAgIaSgADAwAHC0slQFVdVlRTTk8GEwkK)
+issue 1. leo can't do keys and messed up some stuff (i missed a few connections that i fixed with erc)
+issue 2. i forgot to add a key (i made my shift key too large and then it doesn't fit)
+issue 3. my things weren't numbered right so i had to reannotate them
+issue 4. my switches were u and then so was my mcu
+issue 5. my switch was somehow sw_push instead of the other "u" prefix
+
+**Total time spent: 2 hours**
+
 # Sept 3rd:
 I have settled on a 15x5 layout for a 65 keyboard, similar to a current one I own. 
 ![alt_text](images/current.png)
 
 So guess what -- im not very smart and didn't realize the nicenano was somehow ALREADY in my symbols list. so i changed it. why doesnt it still work? well no. apparently the nice nano has extra pins that I forgot about on my symbol, that I also happen to need. 
 ![alt_text](images/nicenanosch.png)
+
+From that, I started on my matrix layout, which I will need to delete and add stabilzers and what not (i still havnet decided about rgb/backlighting but likely not but i should decide soon)
+
+**Total time spent: 0.5 hours**
+
 # Sept 1st: it begins
 
 ok so ive had this dea for a whlie now and the idea is i wana build a 65? 60? % keyboard. i arleady have one thats custom, but i think it would be even cooler if i did the pcb myself (instead of shoving hotswap in it) cus assembleys boring. anyways, today i was scoping out the project. 
