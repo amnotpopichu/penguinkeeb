@@ -4,6 +4,32 @@ author: "alh"
 description: "a ble 65% keyboard"
 created_at: "2026-08-1"
 ---
+# Dec 5th:
+i genuinely wana cry
+first off i was cadding until i realized there was an issue: i had no 3d model for my keyswitch hotswap part. fine. ill go look it up myself
+
+i find out i was using the low profile switch--okay.
+while looking at how the switches fit i learn two things
+#1 my ENTIRE schematic was based on the low profile switch not the full size (yes they are different)
+#2 all of my sockets were at the front not the back, and now i have to rewire EVERYTHING.
+
+so i go and try to fix it (i use an keyboard placer based on a special file for layouts) and i genuienly deleted my orginial file that tells the placer where to put my keys.
+
+
+my keybaord layot editor also does NOT have 65% as a preset so time to start all over!!!
+
+ok luckily i didnt have to start all over and just fixed hte 60% layout to match
+
+![alt_text](images/overlap.png)
+
+you cant make this up
+all of it is wrong after i spent almost another half an hour routing because the stupid software overlapped the diode and the pads and i didnt check until i was done
+im sleeping i give up ive routed a bit
+
+![alt_text](images/ahhalmostalmostalmost.png)
+**Total time spent: 2 hours**
+
+
 # Dec 4th:
 so i forgot to journal for the 3 different times i decided i was going to reroute my keyboard (telling myself i would journal) so am not claming time for that. Long story short i moved stuff around a lot, moved the on off switch around a few times, and then ocasionally forgot that i needed mounting holes. Also swapped the switched for something smaller.
 [new switch](https://www.lcsc.com/product-detail/C393937.html?s_z=n_q_C393937&globalKeyword=C393937)
