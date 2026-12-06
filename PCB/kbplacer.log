@@ -1,0 +1,1402 @@
+INFO: kbplacer_plugin_action.py:73: Plugin version: 0.19
+INFO: kbplacer_plugin_action.py:74: Python version: '3.9.13 (v3.9.13:6de2ca5339, May 17 2022, 11:37:23) \n[Clang 13.0.0 (clang-1300.0.29.30)]'
+INFO: kbplacer_plugin_action.py:75: KiCad version: 10.0.1 with 4.2.2a1 osx-cocoa (phoenix) wxWidgets 3.2.8
+INFO: kbplacer_dialog.py:799: Language: en
+INFO: kbplacer_plugin_action.py:83: GUI state: {"layout_path": "/Users/leohsia29/Downloads/keyboard-layout.json", "key_distance": [19.05, 19.05], "key_info": {"annotation_format": "U{}", "position_option": "Default", "position": {"x": 0.0, "y": 0.0, "orientation": 0.0, "side": "Front"}, "template_path": "", "start_index": 1}, "enable_diode_placement": true, "route_switches_with_diodes": true, "optimize_diodes_orientation": false, "diode_info": {"annotation_format": "D{}", "position_option": "Custom", "position": {"x": 8.8, "y": 4.5, "orientation": 90.0, "side": "Front"}, "template_path": "", "start_index": -1}, "additional_elements": [{"annotation_format": "ST{}", "position_option": "Custom", "position": {"x": 0.0, "y": 0.0, "orientation": 0.0, "side": "Front"}, "template_path": "", "start_index": -1}], "route_rows_and_columns": true, "template_path": "", "generate_outline": false, "outline_delta": 0.0, "layout_offset": null}
+DEBUG: key_placer.py:153: Switches by nets: defaultdict(<class 'list'>, {frozenset({'/r3', '/c2'}): ['U32'], frozenset({'/r3', '/c4'}): ['U34'], frozenset({'/r1', '/c5'}): ['U5'], frozenset({'/r3', '/c15'}): ['U44'], frozenset({'/c12', '/r1'}): ['U12'], frozenset({'/r2', '/c7'}): ['U22'], frozenset({'/r3', '/c14'}): ['U43'], frozenset({'/r3', '/c11'}): ['U41'], frozenset({'/r4', '/c14'}): ['U57'], frozenset({'/c9', '/r1'}): ['U9'], frozenset({'/r5', '/c14'}): ['U66'], frozenset({'/r2', '/c11'}): ['U26'], frozenset({'/r2', '/c12'}): ['U27'], frozenset({'/r4', '/c3'}): ['U47'], frozenset({'/r2', '/c4'}): ['U19'], frozenset({'/r2', '/c13'}): ['U28'], frozenset({'/r4', '/c1'}): ['U45'], frozenset({'/r4', '/c8'}): ['U52'], frozenset({'/r5', '/c1'}): ['U59'], frozenset({'/c3', '/r1'}): ['U3'], frozenset({'/r5', '/c12'}): ['U65'], frozenset({'/r1', '/c8'}): ['U8'], frozenset({'/r2', '/c15'}): ['U30'], frozenset({'/r3', '/c1'}): ['U31'], frozenset({'/r1', '/c6'}): ['U6'], frozenset({'/r2', '/c10'}): ['U25'], frozenset({'/r2', '/c1'}): ['U16'], frozenset({'/r5', '/c3'}): ['U61'], frozenset({'/c15', '/r5'}): ['U67'], frozenset({'/r5', '/c11'}): ['U64'], frozenset({'/r4', '/c12'}): ['U56'], frozenset({'/c15', '/r1'}): ['U15'], frozenset({'/c14', '/r1'}): ['U14'], frozenset({'/r5', '/c6'}): ['U62'], frozenset({'/r3', '/c12'}): ['U42'], frozenset({'/c1', '/r1'}): ['U1'], frozenset({'/r3', '/c8'}): ['U38'], frozenset({'/c10', '/r1'}): ['U10'], frozenset({'/r4', '/c7'}): ['U51'], frozenset({'/r2', '/c8'}): ['U23'], frozenset({'/r2', '/c9'}): ['U24'], frozenset({'/r4', '/c11'}): ['U55'], frozenset({'/r4', '/c4'}): ['U48'], frozenset({'/c15', '/r4'}): ['U58'], frozenset({'/r2', '/c2'}): ['U17'], frozenset({'/r1', '/c7'}): ['U7'], frozenset({'/r2', '/c3'}): ['U18'], frozenset({'/r3', '/c6'}): ['U36'], frozenset({'/r3', '/c5'}): ['U35'], frozenset({'/r4', '/c5'}): ['U49'], frozenset({'/r2', '/c6'}): ['U21'], frozenset({'/r4', '/c9'}): ['U53'], frozenset({'/r3', '/c3'}): ['U33'], frozenset({'/c11', '/r1'}): ['U11'], frozenset({'/r2', '/c14'}): ['U29'], frozenset({'/r1', '/c13'}): ['U13'], frozenset({'/r3', '/c9'}): ['U39'], frozenset({'/r4', '/c10'}): ['U54'], frozenset({'/r2', '/c5'}): ['U20'], frozenset({'/r3', '/c10'}): ['U40'], frozenset({'/r5', '/c2'}): ['U60'], frozenset({'/r4', '/c2'}): ['U46'], frozenset({'/r5', '/c10'}): ['U63'], frozenset({'/r1', '/c2'}): ['U2'], frozenset({'/r3', '/c7'}): ['U37'], frozenset({'/r4', '/c6'}): ['U50'], frozenset({'/r1', '/c4'}): ['U4']})
+DEBUG: key_placer.py:157: Diodes by switch: {'U1': ['D1'], 'U2': ['D2'], 'U53': ['D53'], 'U5': ['D5'], 'U47': ['D47'], 'U8': ['D8'], 'U4': ['D4'], 'U55': ['D55'], 'U52': ['D52'], 'U9': ['D9'], 'U61': ['D61'], 'U11': ['D11'], 'U7': ['D7'], 'U39': ['D39'], 'U22': ['D22'], 'U42': ['D42'], 'U48': ['D48'], 'U27': ['D27'], 'U41': ['D41'], 'U20': ['D20'], 'U58': ['D58'], 'U3': ['D3'], 'U59': ['D59'], 'U30': ['D30'], 'U16': ['D16'], 'U65': ['D65'], 'U14': ['D14'], 'U33': ['D33'], 'U37': ['D37'], 'U43': ['D43'], 'U51': ['D51'], 'U40': ['D40'], 'U62': ['D62'], 'U56': ['D56'], 'U31': ['D31'], 'U67': ['D67'], 'U12': ['D12'], 'U46': ['D46'], 'U54': ['D54'], 'U26': ['D26'], 'U38': ['D38'], 'U57': ['D57'], 'U45': ['D45'], 'U29': ['D29'], 'U21': ['D21'], 'U49': ['D49'], 'U36': ['D36'], 'U6': ['D6'], 'U32': ['D32'], 'U23': ['D23'], 'U34': ['D34'], 'U18': ['D18'], 'U15': ['D15'], 'U66': ['D66'], 'U17': ['D17'], 'U50': ['D50'], 'U63': ['D63'], 'U28': ['D28'], 'U19': ['D19'], 'U35': ['D35'], 'U44': ['D44'], 'U25': ['D25'], 'U64': ['D64'], 'U60': ['D60'], 'U13': ['D13'], 'U10': ['D10'], 'U24': ['D24']}
+INFO: key_placer.py:785: Using key 1U distance: (19.05, 19.05) mm
+INFO: key_placer.py:803: Layout offset: (28575000, 28575000)
+DEBUG: kle_serial.py:1131: Layout with: x_ortholinear_keys=28, y_ortholinear_keys=67, rotated_keys=0, encoders=0, iso_enters=0 and unrecognized_shape_keys=0
+DEBUG: kle_serial.py:1156: Layout tagged: [<KeyboardTag.ROW_STAGGERED: 2>]
+DEBUG: board_modifier.py:119: Setting U1 footprint position: (38100000, 38100000)
+DEBUG: board_modifier.py:119: Setting U2 footprint position: (57150000, 38100000)
+DEBUG: board_modifier.py:119: Setting U3 footprint position: (76200000, 38100000)
+DEBUG: board_modifier.py:119: Setting U4 footprint position: (95250000, 38100000)
+DEBUG: board_modifier.py:119: Setting U5 footprint position: (114300000, 38100000)
+DEBUG: board_modifier.py:119: Setting U6 footprint position: (133350000, 38100000)
+DEBUG: board_modifier.py:119: Setting U7 footprint position: (152400000, 38100000)
+DEBUG: board_modifier.py:119: Setting U8 footprint position: (171450000, 38100000)
+DEBUG: board_modifier.py:119: Setting U9 footprint position: (190500000, 38100000)
+DEBUG: board_modifier.py:119: Setting U10 footprint position: (209550000, 38100000)
+DEBUG: board_modifier.py:119: Setting U11 footprint position: (228600000, 38100000)
+DEBUG: board_modifier.py:119: Setting U12 footprint position: (247650000, 38100000)
+DEBUG: board_modifier.py:119: Setting U13 footprint position: (266700000, 38100000)
+DEBUG: board_modifier.py:119: Setting U14 footprint position: (295275000, 38100000)
+DEBUG: board_modifier.py:119: Setting U15 footprint position: (323850000, 38100000)
+DEBUG: board_modifier.py:119: Setting U16 footprint position: (42862500, 57150000)
+DEBUG: board_modifier.py:119: Setting U17 footprint position: (66675000, 57150000)
+DEBUG: board_modifier.py:119: Setting U18 footprint position: (85725000, 57150000)
+DEBUG: board_modifier.py:119: Setting U19 footprint position: (104775000, 57150000)
+DEBUG: board_modifier.py:119: Setting U20 footprint position: (123825000, 57150000)
+DEBUG: board_modifier.py:119: Setting U21 footprint position: (142875000, 57150000)
+DEBUG: board_modifier.py:119: Setting U22 footprint position: (161925000, 57150000)
+DEBUG: board_modifier.py:119: Setting U23 footprint position: (180975000, 57150000)
+DEBUG: board_modifier.py:119: Setting U24 footprint position: (200025000, 57150000)
+DEBUG: board_modifier.py:119: Setting U25 footprint position: (219075000, 57150000)
+DEBUG: board_modifier.py:119: Setting U26 footprint position: (238125000, 57150000)
+DEBUG: board_modifier.py:119: Setting U27 footprint position: (257175000, 57150000)
+DEBUG: board_modifier.py:119: Setting U28 footprint position: (276225000, 57150000)
+DEBUG: board_modifier.py:119: Setting U29 footprint position: (300037500, 57150000)
+DEBUG: board_modifier.py:119: Setting U30 footprint position: (323850000, 57150000)
+DEBUG: board_modifier.py:119: Setting U31 footprint position: (45243750, 76200000)
+DEBUG: board_modifier.py:119: Setting U32 footprint position: (71437500, 76200000)
+DEBUG: board_modifier.py:119: Setting U33 footprint position: (90487500, 76200000)
+DEBUG: board_modifier.py:119: Setting U34 footprint position: (109537500, 76200000)
+DEBUG: board_modifier.py:119: Setting U35 footprint position: (128587500, 76200000)
+DEBUG: board_modifier.py:119: Setting U36 footprint position: (147637500, 76200000)
+DEBUG: board_modifier.py:119: Setting U37 footprint position: (166687500, 76200000)
+DEBUG: board_modifier.py:119: Setting U38 footprint position: (185737500, 76200000)
+DEBUG: board_modifier.py:119: Setting U39 footprint position: (204787500, 76200000)
+DEBUG: board_modifier.py:119: Setting U40 footprint position: (223837500, 76200000)
+DEBUG: board_modifier.py:119: Setting U41 footprint position: (242887500, 76200000)
+DEBUG: board_modifier.py:119: Setting U42 footprint position: (261937500, 76200000)
+DEBUG: board_modifier.py:119: Setting U43 footprint position: (295275000, 76200000)
+DEBUG: board_modifier.py:119: Setting U44 footprint position: (323850000, 76200000)
+DEBUG: board_modifier.py:119: Setting U45 footprint position: (50006250, 95250000)
+DEBUG: board_modifier.py:119: Setting U46 footprint position: (80962500, 95250000)
+DEBUG: board_modifier.py:119: Setting U47 footprint position: (100012500, 95250000)
+DEBUG: board_modifier.py:119: Setting U48 footprint position: (119062500, 95250000)
+DEBUG: board_modifier.py:119: Setting U49 footprint position: (138112500, 95250000)
+DEBUG: board_modifier.py:119: Setting U50 footprint position: (157162500, 95250000)
+DEBUG: board_modifier.py:119: Setting U51 footprint position: (176212500, 95250000)
+DEBUG: board_modifier.py:119: Setting U52 footprint position: (195262500, 95250000)
+DEBUG: board_modifier.py:119: Setting U53 footprint position: (214312500, 95250000)
+DEBUG: board_modifier.py:119: Setting U54 footprint position: (233362500, 95250000)
+DEBUG: board_modifier.py:119: Setting U55 footprint position: (252412500, 95250000)
+DEBUG: board_modifier.py:119: Setting U56 footprint position: (278606250, 95250000)
+DEBUG: board_modifier.py:119: Setting U57 footprint position: (304800000, 95250000)
+DEBUG: board_modifier.py:119: Setting U58 footprint position: (323850000, 95250000)
+DEBUG: board_modifier.py:119: Setting U59 footprint position: (40481250, 114300000)
+DEBUG: board_modifier.py:119: Setting U60 footprint position: (64293750, 114300000)
+DEBUG: board_modifier.py:119: Setting U61 footprint position: (88106250, 114300000)
+DEBUG: board_modifier.py:119: Setting U62 footprint position: (159543750, 114300000)
+DEBUG: board_modifier.py:119: Setting U63 footprint position: (230981250, 114300000)
+DEBUG: board_modifier.py:119: Setting U64 footprint position: (254793750, 114300000)
+DEBUG: board_modifier.py:119: Setting U65 footprint position: (285750000, 114300000)
+DEBUG: board_modifier.py:119: Setting U66 footprint position: (304800000, 114300000)
+DEBUG: board_modifier.py:119: Setting U67 footprint position: (323850000, 114300000)
+INFO: key_placer.py:1238: Diode info: [ElementInfo(annotation_format='D{}', position_option=<PositionOption.CUSTOM: 'Custom'>, position=ElementPosition(x=8.8, y=4.5, orientation=90.0, side=<Side.FRONT: 'Front'>), template_path='', start_index=-1)]
+DEBUG: board_modifier.py:132: Getting U1 footprint position: (38100000, 38100000)
+DEBUG: board_modifier.py:119: Setting D1 footprint position: (46900000, 42600000)
+DEBUG: board_modifier.py:132: Getting U2 footprint position: (57150000, 38100000)
+DEBUG: board_modifier.py:119: Setting D2 footprint position: (65950000, 42600000)
+DEBUG: board_modifier.py:132: Getting U3 footprint position: (76200000, 38100000)
+DEBUG: board_modifier.py:119: Setting D3 footprint position: (85000000, 42600000)
+DEBUG: board_modifier.py:132: Getting U4 footprint position: (95250000, 38100000)
+DEBUG: board_modifier.py:119: Setting D4 footprint position: (104050000, 42600000)
+DEBUG: board_modifier.py:132: Getting U5 footprint position: (114300000, 38100000)
+DEBUG: board_modifier.py:119: Setting D5 footprint position: (123100000, 42600000)
+DEBUG: board_modifier.py:132: Getting U6 footprint position: (133350000, 38100000)
+DEBUG: board_modifier.py:119: Setting D6 footprint position: (142150000, 42600000)
+DEBUG: board_modifier.py:132: Getting U7 footprint position: (152400000, 38100000)
+DEBUG: board_modifier.py:119: Setting D7 footprint position: (161200000, 42600000)
+DEBUG: board_modifier.py:132: Getting U8 footprint position: (171450000, 38100000)
+DEBUG: board_modifier.py:119: Setting D8 footprint position: (180250000, 42600000)
+DEBUG: board_modifier.py:132: Getting U9 footprint position: (190500000, 38100000)
+DEBUG: board_modifier.py:119: Setting D9 footprint position: (199300000, 42600000)
+DEBUG: board_modifier.py:132: Getting U10 footprint position: (209550000, 38100000)
+DEBUG: board_modifier.py:119: Setting D10 footprint position: (218350000, 42600000)
+DEBUG: board_modifier.py:132: Getting U11 footprint position: (228600000, 38100000)
+DEBUG: board_modifier.py:119: Setting D11 footprint position: (237400000, 42600000)
+DEBUG: board_modifier.py:132: Getting U12 footprint position: (247650000, 38100000)
+DEBUG: board_modifier.py:119: Setting D12 footprint position: (256450000, 42600000)
+DEBUG: board_modifier.py:132: Getting U13 footprint position: (266700000, 38100000)
+DEBUG: board_modifier.py:119: Setting D13 footprint position: (275500000, 42600000)
+DEBUG: board_modifier.py:132: Getting U14 footprint position: (295275000, 38100000)
+DEBUG: board_modifier.py:119: Setting D14 footprint position: (304075000, 42600000)
+DEBUG: board_modifier.py:132: Getting U15 footprint position: (323850000, 38100000)
+DEBUG: board_modifier.py:119: Setting D15 footprint position: (332650000, 42600000)
+DEBUG: board_modifier.py:132: Getting U16 footprint position: (42862500, 57150000)
+DEBUG: board_modifier.py:119: Setting D16 footprint position: (51662500, 61650000)
+DEBUG: board_modifier.py:132: Getting U17 footprint position: (66675000, 57150000)
+DEBUG: board_modifier.py:119: Setting D17 footprint position: (75475000, 61650000)
+DEBUG: board_modifier.py:132: Getting U18 footprint position: (85725000, 57150000)
+DEBUG: board_modifier.py:119: Setting D18 footprint position: (94525000, 61650000)
+DEBUG: board_modifier.py:132: Getting U19 footprint position: (104775000, 57150000)
+DEBUG: board_modifier.py:119: Setting D19 footprint position: (113575000, 61650000)
+DEBUG: board_modifier.py:132: Getting U20 footprint position: (123825000, 57150000)
+DEBUG: board_modifier.py:119: Setting D20 footprint position: (132625000, 61650000)
+DEBUG: board_modifier.py:132: Getting U21 footprint position: (142875000, 57150000)
+DEBUG: board_modifier.py:119: Setting D21 footprint position: (151675000, 61650000)
+DEBUG: board_modifier.py:132: Getting U22 footprint position: (161925000, 57150000)
+DEBUG: board_modifier.py:119: Setting D22 footprint position: (170725000, 61650000)
+DEBUG: board_modifier.py:132: Getting U23 footprint position: (180975000, 57150000)
+DEBUG: board_modifier.py:119: Setting D23 footprint position: (189775000, 61650000)
+DEBUG: board_modifier.py:132: Getting U24 footprint position: (200025000, 57150000)
+DEBUG: board_modifier.py:119: Setting D24 footprint position: (208825000, 61650000)
+DEBUG: board_modifier.py:132: Getting U25 footprint position: (219075000, 57150000)
+DEBUG: board_modifier.py:119: Setting D25 footprint position: (227875000, 61650000)
+DEBUG: board_modifier.py:132: Getting U26 footprint position: (238125000, 57150000)
+DEBUG: board_modifier.py:119: Setting D26 footprint position: (246925000, 61650000)
+DEBUG: board_modifier.py:132: Getting U27 footprint position: (257175000, 57150000)
+DEBUG: board_modifier.py:119: Setting D27 footprint position: (265975000, 61650000)
+DEBUG: board_modifier.py:132: Getting U28 footprint position: (276225000, 57150000)
+DEBUG: board_modifier.py:119: Setting D28 footprint position: (285025000, 61650000)
+DEBUG: board_modifier.py:132: Getting U29 footprint position: (300037500, 57150000)
+DEBUG: board_modifier.py:119: Setting D29 footprint position: (308837500, 61650000)
+DEBUG: board_modifier.py:132: Getting U30 footprint position: (323850000, 57150000)
+DEBUG: board_modifier.py:119: Setting D30 footprint position: (332650000, 61650000)
+DEBUG: board_modifier.py:132: Getting U31 footprint position: (45243750, 76200000)
+DEBUG: board_modifier.py:119: Setting D31 footprint position: (54043750, 80700000)
+DEBUG: board_modifier.py:132: Getting U32 footprint position: (71437500, 76200000)
+DEBUG: board_modifier.py:119: Setting D32 footprint position: (80237500, 80700000)
+DEBUG: board_modifier.py:132: Getting U33 footprint position: (90487500, 76200000)
+DEBUG: board_modifier.py:119: Setting D33 footprint position: (99287500, 80700000)
+DEBUG: board_modifier.py:132: Getting U34 footprint position: (109537500, 76200000)
+DEBUG: board_modifier.py:119: Setting D34 footprint position: (118337500, 80700000)
+DEBUG: board_modifier.py:132: Getting U35 footprint position: (128587500, 76200000)
+DEBUG: board_modifier.py:119: Setting D35 footprint position: (137387500, 80700000)
+DEBUG: board_modifier.py:132: Getting U36 footprint position: (147637500, 76200000)
+DEBUG: board_modifier.py:119: Setting D36 footprint position: (156437500, 80700000)
+DEBUG: board_modifier.py:132: Getting U37 footprint position: (166687500, 76200000)
+DEBUG: board_modifier.py:119: Setting D37 footprint position: (175487500, 80700000)
+DEBUG: board_modifier.py:132: Getting U38 footprint position: (185737500, 76200000)
+DEBUG: board_modifier.py:119: Setting D38 footprint position: (194537500, 80700000)
+DEBUG: board_modifier.py:132: Getting U39 footprint position: (204787500, 76200000)
+DEBUG: board_modifier.py:119: Setting D39 footprint position: (213587500, 80700000)
+DEBUG: board_modifier.py:132: Getting U40 footprint position: (223837500, 76200000)
+DEBUG: board_modifier.py:119: Setting D40 footprint position: (232637500, 80700000)
+DEBUG: board_modifier.py:132: Getting U41 footprint position: (242887500, 76200000)
+DEBUG: board_modifier.py:119: Setting D41 footprint position: (251687500, 80700000)
+DEBUG: board_modifier.py:132: Getting U42 footprint position: (261937500, 76200000)
+DEBUG: board_modifier.py:119: Setting D42 footprint position: (270737500, 80700000)
+DEBUG: board_modifier.py:132: Getting U43 footprint position: (295275000, 76200000)
+DEBUG: board_modifier.py:119: Setting D43 footprint position: (304075000, 80700000)
+DEBUG: board_modifier.py:132: Getting U44 footprint position: (323850000, 76200000)
+DEBUG: board_modifier.py:119: Setting D44 footprint position: (332650000, 80700000)
+DEBUG: board_modifier.py:132: Getting U45 footprint position: (50006250, 95250000)
+DEBUG: board_modifier.py:119: Setting D45 footprint position: (58806250, 99750000)
+DEBUG: board_modifier.py:132: Getting U46 footprint position: (80962500, 95250000)
+DEBUG: board_modifier.py:119: Setting D46 footprint position: (89762500, 99750000)
+DEBUG: board_modifier.py:132: Getting U47 footprint position: (100012500, 95250000)
+DEBUG: board_modifier.py:119: Setting D47 footprint position: (108812500, 99750000)
+DEBUG: board_modifier.py:132: Getting U48 footprint position: (119062500, 95250000)
+DEBUG: board_modifier.py:119: Setting D48 footprint position: (127862500, 99750000)
+DEBUG: board_modifier.py:132: Getting U49 footprint position: (138112500, 95250000)
+DEBUG: board_modifier.py:119: Setting D49 footprint position: (146912500, 99750000)
+DEBUG: board_modifier.py:132: Getting U50 footprint position: (157162500, 95250000)
+DEBUG: board_modifier.py:119: Setting D50 footprint position: (165962500, 99750000)
+DEBUG: board_modifier.py:132: Getting U51 footprint position: (176212500, 95250000)
+DEBUG: board_modifier.py:119: Setting D51 footprint position: (185012500, 99750000)
+DEBUG: board_modifier.py:132: Getting U52 footprint position: (195262500, 95250000)
+DEBUG: board_modifier.py:119: Setting D52 footprint position: (204062500, 99750000)
+DEBUG: board_modifier.py:132: Getting U53 footprint position: (214312500, 95250000)
+DEBUG: board_modifier.py:119: Setting D53 footprint position: (223112500, 99750000)
+DEBUG: board_modifier.py:132: Getting U54 footprint position: (233362500, 95250000)
+DEBUG: board_modifier.py:119: Setting D54 footprint position: (242162500, 99750000)
+DEBUG: board_modifier.py:132: Getting U55 footprint position: (252412500, 95250000)
+DEBUG: board_modifier.py:119: Setting D55 footprint position: (261212500, 99750000)
+DEBUG: board_modifier.py:132: Getting U56 footprint position: (278606250, 95250000)
+DEBUG: board_modifier.py:119: Setting D56 footprint position: (287406250, 99750000)
+DEBUG: board_modifier.py:132: Getting U57 footprint position: (304800000, 95250000)
+DEBUG: board_modifier.py:119: Setting D57 footprint position: (313600000, 99750000)
+DEBUG: board_modifier.py:132: Getting U58 footprint position: (323850000, 95250000)
+DEBUG: board_modifier.py:119: Setting D58 footprint position: (332650000, 99750000)
+DEBUG: board_modifier.py:132: Getting U59 footprint position: (40481250, 114300000)
+DEBUG: board_modifier.py:119: Setting D59 footprint position: (49281250, 118800000)
+DEBUG: board_modifier.py:132: Getting U60 footprint position: (64293750, 114300000)
+DEBUG: board_modifier.py:119: Setting D60 footprint position: (73093750, 118800000)
+DEBUG: board_modifier.py:132: Getting U61 footprint position: (88106250, 114300000)
+DEBUG: board_modifier.py:119: Setting D61 footprint position: (96906250, 118800000)
+DEBUG: board_modifier.py:132: Getting U62 footprint position: (159543750, 114300000)
+DEBUG: board_modifier.py:119: Setting D62 footprint position: (168343750, 118800000)
+DEBUG: board_modifier.py:132: Getting U63 footprint position: (230981250, 114300000)
+DEBUG: board_modifier.py:119: Setting D63 footprint position: (239781250, 118800000)
+DEBUG: board_modifier.py:132: Getting U64 footprint position: (254793750, 114300000)
+DEBUG: board_modifier.py:119: Setting D64 footprint position: (263593750, 118800000)
+DEBUG: board_modifier.py:132: Getting U65 footprint position: (285750000, 114300000)
+DEBUG: board_modifier.py:119: Setting D65 footprint position: (294550000, 118800000)
+DEBUG: board_modifier.py:132: Getting U66 footprint position: (304800000, 114300000)
+DEBUG: board_modifier.py:119: Setting D66 footprint position: (313600000, 118800000)
+DEBUG: board_modifier.py:132: Getting U67 footprint position: (323850000, 114300000)
+DEBUG: board_modifier.py:119: Setting D67 footprint position: (332650000, 118800000)
+INFO: key_placer.py:979: Placing additional elements for U32
+DEBUG: board_modifier.py:132: Getting U32 footprint position: (71437500, 76200000)
+DEBUG: board_modifier.py:84: Searching for optional ST32 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U34
+DEBUG: board_modifier.py:132: Getting U34 footprint position: (109537500, 76200000)
+DEBUG: board_modifier.py:84: Searching for optional ST34 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U5
+DEBUG: board_modifier.py:132: Getting U5 footprint position: (114300000, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST5 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U44
+DEBUG: board_modifier.py:132: Getting U44 footprint position: (323850000, 76200000)
+DEBUG: board_modifier.py:84: Searching for optional ST44 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U12
+DEBUG: board_modifier.py:132: Getting U12 footprint position: (247650000, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST12 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U22
+DEBUG: board_modifier.py:132: Getting U22 footprint position: (161925000, 57150000)
+DEBUG: board_modifier.py:84: Searching for optional ST22 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U43
+DEBUG: board_modifier.py:132: Getting U43 footprint position: (295275000, 76200000)
+DEBUG: board_modifier.py:84: Searching for optional ST43 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U41
+DEBUG: board_modifier.py:132: Getting U41 footprint position: (242887500, 76200000)
+DEBUG: board_modifier.py:84: Searching for optional ST41 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U57
+DEBUG: board_modifier.py:132: Getting U57 footprint position: (304800000, 95250000)
+DEBUG: board_modifier.py:84: Searching for optional ST57 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U9
+DEBUG: board_modifier.py:132: Getting U9 footprint position: (190500000, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST9 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U66
+DEBUG: board_modifier.py:132: Getting U66 footprint position: (304800000, 114300000)
+DEBUG: board_modifier.py:84: Searching for optional ST66 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U26
+DEBUG: board_modifier.py:132: Getting U26 footprint position: (238125000, 57150000)
+DEBUG: board_modifier.py:84: Searching for optional ST26 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U27
+DEBUG: board_modifier.py:132: Getting U27 footprint position: (257175000, 57150000)
+DEBUG: board_modifier.py:84: Searching for optional ST27 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U47
+DEBUG: board_modifier.py:132: Getting U47 footprint position: (100012500, 95250000)
+DEBUG: board_modifier.py:84: Searching for optional ST47 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U19
+DEBUG: board_modifier.py:132: Getting U19 footprint position: (104775000, 57150000)
+DEBUG: board_modifier.py:84: Searching for optional ST19 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U28
+DEBUG: board_modifier.py:132: Getting U28 footprint position: (276225000, 57150000)
+DEBUG: board_modifier.py:84: Searching for optional ST28 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U45
+DEBUG: board_modifier.py:132: Getting U45 footprint position: (50006250, 95250000)
+DEBUG: board_modifier.py:84: Searching for optional ST45 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U52
+DEBUG: board_modifier.py:132: Getting U52 footprint position: (195262500, 95250000)
+DEBUG: board_modifier.py:84: Searching for optional ST52 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U59
+DEBUG: board_modifier.py:132: Getting U59 footprint position: (40481250, 114300000)
+DEBUG: board_modifier.py:84: Searching for optional ST59 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U3
+DEBUG: board_modifier.py:132: Getting U3 footprint position: (76200000, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST3 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U65
+DEBUG: board_modifier.py:132: Getting U65 footprint position: (285750000, 114300000)
+DEBUG: board_modifier.py:84: Searching for optional ST65 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U8
+DEBUG: board_modifier.py:132: Getting U8 footprint position: (171450000, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST8 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U30
+DEBUG: board_modifier.py:132: Getting U30 footprint position: (323850000, 57150000)
+DEBUG: board_modifier.py:84: Searching for optional ST30 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U31
+DEBUG: board_modifier.py:132: Getting U31 footprint position: (45243750, 76200000)
+DEBUG: board_modifier.py:84: Searching for optional ST31 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U6
+DEBUG: board_modifier.py:132: Getting U6 footprint position: (133350000, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST6 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U25
+DEBUG: board_modifier.py:132: Getting U25 footprint position: (219075000, 57150000)
+DEBUG: board_modifier.py:84: Searching for optional ST25 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U16
+DEBUG: board_modifier.py:132: Getting U16 footprint position: (42862500, 57150000)
+DEBUG: board_modifier.py:84: Searching for optional ST16 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U61
+DEBUG: board_modifier.py:132: Getting U61 footprint position: (88106250, 114300000)
+DEBUG: board_modifier.py:84: Searching for optional ST61 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U67
+DEBUG: board_modifier.py:132: Getting U67 footprint position: (323850000, 114300000)
+DEBUG: board_modifier.py:84: Searching for optional ST67 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U64
+DEBUG: board_modifier.py:132: Getting U64 footprint position: (254793750, 114300000)
+DEBUG: board_modifier.py:84: Searching for optional ST64 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U56
+DEBUG: board_modifier.py:132: Getting U56 footprint position: (278606250, 95250000)
+DEBUG: board_modifier.py:84: Searching for optional ST56 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U15
+DEBUG: board_modifier.py:132: Getting U15 footprint position: (323850000, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST15 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U14
+DEBUG: board_modifier.py:132: Getting U14 footprint position: (295275000, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST14 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U62
+DEBUG: board_modifier.py:132: Getting U62 footprint position: (159543750, 114300000)
+DEBUG: board_modifier.py:84: Searching for optional ST62 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U42
+DEBUG: board_modifier.py:132: Getting U42 footprint position: (261937500, 76200000)
+DEBUG: board_modifier.py:84: Searching for optional ST42 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U1
+DEBUG: board_modifier.py:132: Getting U1 footprint position: (38100000, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST1 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U38
+DEBUG: board_modifier.py:132: Getting U38 footprint position: (185737500, 76200000)
+DEBUG: board_modifier.py:84: Searching for optional ST38 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U10
+DEBUG: board_modifier.py:132: Getting U10 footprint position: (209550000, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST10 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U51
+DEBUG: board_modifier.py:132: Getting U51 footprint position: (176212500, 95250000)
+DEBUG: board_modifier.py:84: Searching for optional ST51 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U23
+DEBUG: board_modifier.py:132: Getting U23 footprint position: (180975000, 57150000)
+DEBUG: board_modifier.py:84: Searching for optional ST23 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U24
+DEBUG: board_modifier.py:132: Getting U24 footprint position: (200025000, 57150000)
+DEBUG: board_modifier.py:84: Searching for optional ST24 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U55
+DEBUG: board_modifier.py:132: Getting U55 footprint position: (252412500, 95250000)
+DEBUG: board_modifier.py:84: Searching for optional ST55 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U48
+DEBUG: board_modifier.py:132: Getting U48 footprint position: (119062500, 95250000)
+DEBUG: board_modifier.py:84: Searching for optional ST48 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U58
+DEBUG: board_modifier.py:132: Getting U58 footprint position: (323850000, 95250000)
+DEBUG: board_modifier.py:84: Searching for optional ST58 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U17
+DEBUG: board_modifier.py:132: Getting U17 footprint position: (66675000, 57150000)
+DEBUG: board_modifier.py:84: Searching for optional ST17 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U7
+DEBUG: board_modifier.py:132: Getting U7 footprint position: (152400000, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST7 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U18
+DEBUG: board_modifier.py:132: Getting U18 footprint position: (85725000, 57150000)
+DEBUG: board_modifier.py:84: Searching for optional ST18 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U36
+DEBUG: board_modifier.py:132: Getting U36 footprint position: (147637500, 76200000)
+DEBUG: board_modifier.py:84: Searching for optional ST36 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U35
+DEBUG: board_modifier.py:132: Getting U35 footprint position: (128587500, 76200000)
+DEBUG: board_modifier.py:84: Searching for optional ST35 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U49
+DEBUG: board_modifier.py:132: Getting U49 footprint position: (138112500, 95250000)
+DEBUG: board_modifier.py:84: Searching for optional ST49 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U21
+DEBUG: board_modifier.py:132: Getting U21 footprint position: (142875000, 57150000)
+DEBUG: board_modifier.py:84: Searching for optional ST21 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U53
+DEBUG: board_modifier.py:132: Getting U53 footprint position: (214312500, 95250000)
+DEBUG: board_modifier.py:84: Searching for optional ST53 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U33
+DEBUG: board_modifier.py:132: Getting U33 footprint position: (90487500, 76200000)
+DEBUG: board_modifier.py:84: Searching for optional ST33 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U11
+DEBUG: board_modifier.py:132: Getting U11 footprint position: (228600000, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST11 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U29
+DEBUG: board_modifier.py:132: Getting U29 footprint position: (300037500, 57150000)
+DEBUG: board_modifier.py:84: Searching for optional ST29 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U13
+DEBUG: board_modifier.py:132: Getting U13 footprint position: (266700000, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST13 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U39
+DEBUG: board_modifier.py:132: Getting U39 footprint position: (204787500, 76200000)
+DEBUG: board_modifier.py:84: Searching for optional ST39 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U54
+DEBUG: board_modifier.py:132: Getting U54 footprint position: (233362500, 95250000)
+DEBUG: board_modifier.py:84: Searching for optional ST54 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U20
+DEBUG: board_modifier.py:132: Getting U20 footprint position: (123825000, 57150000)
+DEBUG: board_modifier.py:84: Searching for optional ST20 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U40
+DEBUG: board_modifier.py:132: Getting U40 footprint position: (223837500, 76200000)
+DEBUG: board_modifier.py:84: Searching for optional ST40 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U60
+DEBUG: board_modifier.py:132: Getting U60 footprint position: (64293750, 114300000)
+DEBUG: board_modifier.py:84: Searching for optional ST60 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U46
+DEBUG: board_modifier.py:132: Getting U46 footprint position: (80962500, 95250000)
+DEBUG: board_modifier.py:84: Searching for optional ST46 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U63
+DEBUG: board_modifier.py:132: Getting U63 footprint position: (230981250, 114300000)
+DEBUG: board_modifier.py:84: Searching for optional ST63 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U2
+DEBUG: board_modifier.py:132: Getting U2 footprint position: (57150000, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST2 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U37
+DEBUG: board_modifier.py:132: Getting U37 footprint position: (166687500, 76200000)
+DEBUG: board_modifier.py:84: Searching for optional ST37 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U50
+DEBUG: board_modifier.py:132: Getting U50 footprint position: (157162500, 95250000)
+DEBUG: board_modifier.py:84: Searching for optional ST50 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:979: Placing additional elements for U4
+DEBUG: board_modifier.py:132: Getting U4 footprint position: (95250000, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST4 footprint in /Users/leohsia29/Documents/projects/penguinkeeb/PCB/Untitled.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:512: Routing U32 with D32
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U32:2' at (63877500, 73660000) with pad 'D32:2' at (80237500, 73080000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U34 with D34
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U34:2' at (101977500, 73660000) with pad 'D34:2' at (118337500, 73080000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U5 with D5
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U5:2' at (106740000, 35560000) with pad 'D5:2' at (123100000, 34980000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U44 with D44
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U44:2' at (316290000, 73660000) with pad 'D44:2' at (332650000, 73080000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U12 with D12
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U12:2' at (240090000, 35560000) with pad 'D12:2' at (256450000, 34980000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U22 with D22
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U22:2' at (154365000, 54610000) with pad 'D22:2' at (170725000, 54030000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U43 with D43
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U43:2' at (287715000, 73660000) with pad 'D43:2' at (304075000, 73080000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U41 with D41
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U41:2' at (235327500, 73660000) with pad 'D41:2' at (251687500, 73080000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U57 with D57
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U57:2' at (297240000, 92710000) with pad 'D57:2' at (313600000, 92130000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U9 with D9
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U9:2' at (182940000, 35560000) with pad 'D9:2' at (199300000, 34980000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U66 with D66
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U66:2' at (297240000, 111760000) with pad 'D66:2' at (313600000, 111180000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U26 with D26
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U26:2' at (230565000, 54610000) with pad 'D26:2' at (246925000, 54030000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U27 with D27
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U27:2' at (249615000, 54610000) with pad 'D27:2' at (265975000, 54030000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U47 with D47
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U47:2' at (92452500, 92710000) with pad 'D47:2' at (108812500, 92130000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U19 with D19
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U19:2' at (97215000, 54610000) with pad 'D19:2' at (113575000, 54030000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U28 with D28
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U28:2' at (268665000, 54610000) with pad 'D28:2' at (285025000, 54030000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U45 with D45
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U45:2' at (42446250, 92710000) with pad 'D45:2' at (58806250, 92130000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U52 with D52
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U52:2' at (187702500, 92710000) with pad 'D52:2' at (204062500, 92130000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U59 with D59
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U59:2' at (32921250, 111760000) with pad 'D59:2' at (49281250, 111180000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U3 with D3
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U3:2' at (68640000, 35560000) with pad 'D3:2' at (85000000, 34980000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U65 with D65
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U65:2' at (278190000, 111760000) with pad 'D65:2' at (294550000, 111180000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U8 with D8
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U8:2' at (163890000, 35560000) with pad 'D8:2' at (180250000, 34980000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U30 with D30
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U30:2' at (316290000, 54610000) with pad 'D30:2' at (332650000, 54030000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U31 with D31
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U31:2' at (37683750, 73660000) with pad 'D31:2' at (54043750, 73080000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U6 with D6
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U6:2' at (125790000, 35560000) with pad 'D6:2' at (142150000, 34980000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U25 with D25
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U25:2' at (211515000, 54610000) with pad 'D25:2' at (227875000, 54030000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U16 with D16
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U16:2' at (35302500, 54610000) with pad 'D16:2' at (51662500, 54030000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U61 with D61
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U61:2' at (80546250, 111760000) with pad 'D61:2' at (96906250, 111180000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U67 with D67
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U67:2' at (316290000, 111760000) with pad 'D67:2' at (332650000, 111180000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U64 with D64
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U64:2' at (247233750, 111760000) with pad 'D64:2' at (263593750, 111180000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U56 with D56
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U56:2' at (271046250, 92710000) with pad 'D56:2' at (287406250, 92130000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U15 with D15
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U15:2' at (316290000, 35560000) with pad 'D15:2' at (332650000, 34980000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U14 with D14
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U14:2' at (287715000, 35560000) with pad 'D14:2' at (304075000, 34980000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U62 with D62
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U62:2' at (151983750, 111760000) with pad 'D62:2' at (168343750, 111180000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U42 with D42
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U42:2' at (254377500, 73660000) with pad 'D42:2' at (270737500, 73080000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U1 with D1
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U1:2' at (30540000, 35560000) with pad 'D1:2' at (46900000, 34980000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U38 with D38
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U38:2' at (178177500, 73660000) with pad 'D38:2' at (194537500, 73080000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U10 with D10
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U10:2' at (201990000, 35560000) with pad 'D10:2' at (218350000, 34980000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U51 with D51
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U51:2' at (168652500, 92710000) with pad 'D51:2' at (185012500, 92130000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U23 with D23
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U23:2' at (173415000, 54610000) with pad 'D23:2' at (189775000, 54030000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U24 with D24
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U24:2' at (192465000, 54610000) with pad 'D24:2' at (208825000, 54030000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U55 with D55
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U55:2' at (244852500, 92710000) with pad 'D55:2' at (261212500, 92130000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U48 with D48
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U48:2' at (111502500, 92710000) with pad 'D48:2' at (127862500, 92130000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U58 with D58
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U58:2' at (316290000, 92710000) with pad 'D58:2' at (332650000, 92130000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U17 with D17
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U17:2' at (59115000, 54610000) with pad 'D17:2' at (75475000, 54030000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U7 with D7
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U7:2' at (144840000, 35560000) with pad 'D7:2' at (161200000, 34980000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U18 with D18
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U18:2' at (78165000, 54610000) with pad 'D18:2' at (94525000, 54030000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U36 with D36
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U36:2' at (140077500, 73660000) with pad 'D36:2' at (156437500, 73080000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U35 with D35
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U35:2' at (121027500, 73660000) with pad 'D35:2' at (137387500, 73080000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U49 with D49
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U49:2' at (130552500, 92710000) with pad 'D49:2' at (146912500, 92130000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U21 with D21
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U21:2' at (135315000, 54610000) with pad 'D21:2' at (151675000, 54030000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U53 with D53
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U53:2' at (206752500, 92710000) with pad 'D53:2' at (223112500, 92130000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U33 with D33
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U33:2' at (82927500, 73660000) with pad 'D33:2' at (99287500, 73080000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U11 with D11
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U11:2' at (221040000, 35560000) with pad 'D11:2' at (237400000, 34980000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U29 with D29
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U29:2' at (292477500, 54610000) with pad 'D29:2' at (308837500, 54030000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U13 with D13
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U13:2' at (259140000, 35560000) with pad 'D13:2' at (275500000, 34980000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U39 with D39
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U39:2' at (197227500, 73660000) with pad 'D39:2' at (213587500, 73080000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U54 with D54
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U54:2' at (225802500, 92710000) with pad 'D54:2' at (242162500, 92130000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U20 with D20
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U20:2' at (116265000, 54610000) with pad 'D20:2' at (132625000, 54030000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U40 with D40
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U40:2' at (216277500, 73660000) with pad 'D40:2' at (232637500, 73080000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U60 with D60
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U60:2' at (56733750, 111760000) with pad 'D60:2' at (73093750, 111180000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U46 with D46
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U46:2' at (73402500, 92710000) with pad 'D46:2' at (89762500, 92130000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U63 with D63
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U63:2' at (223421250, 111760000) with pad 'D63:2' at (239781250, 111180000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U2 with D2
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U2:2' at (49590000, 35560000) with pad 'D2:2' at (65950000, 34980000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U37 with D37
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U37:2' at (159127500, 73660000) with pad 'D37:2' at (175487500, 73080000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U50 with D50
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U50:2' at (149602500, 92710000) with pad 'D50:2' at (165962500, 92130000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:512: Routing U4 with D4
+INFO: key_placer.py:514: Using internal autorouter method
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U4:2' at (87690000, 35560000) with pad 'D4:2' at (104050000, 34980000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:1035: Routing /r4 pads
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D45:1' at (58806250, 99750000) with pad 'D46:1' at (89762500, 99750000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(58806250, 99750000), (89762500, 99750000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D46:1' at (89762500, 99750000) with pad 'J1:21' at (99240000, 180110000) using coordinate system rotated by 0 degree(s)
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D46:1' at (89762500, 99750000) with pad 'D47:1' at (108812500, 99750000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(89762500, 99750000), (108812500, 99750000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D47:1' at (108812500, 99750000) with pad 'D48:1' at (127862500, 99750000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(108812500, 99750000), (127862500, 99750000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D48:1' at (127862500, 99750000) with pad 'D49:1' at (146912500, 99750000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(127862500, 99750000), (146912500, 99750000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D49:1' at (146912500, 99750000) with pad 'D50:1' at (165962500, 99750000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(146912500, 99750000), (165962500, 99750000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D50:1' at (165962500, 99750000) with pad 'D51:1' at (185012500, 99750000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(165962500, 99750000), (185012500, 99750000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D51:1' at (185012500, 99750000) with pad 'D52:1' at (204062500, 99750000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(185012500, 99750000), (204062500, 99750000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D52:1' at (204062500, 99750000) with pad 'D53:1' at (223112500, 99750000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(204062500, 99750000), (223112500, 99750000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D53:1' at (223112500, 99750000) with pad 'D54:1' at (242162500, 99750000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(223112500, 99750000), (242162500, 99750000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D54:1' at (242162500, 99750000) with pad 'D55:1' at (261212500, 99750000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(242162500, 99750000), (261212500, 99750000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D55:1' at (261212500, 99750000) with pad 'D56:1' at (287406250, 99750000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(261212500, 99750000), (287406250, 99750000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D56:1' at (287406250, 99750000) with pad 'D57:1' at (313600000, 99750000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(287406250, 99750000), (313600000, 99750000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D57:1' at (313600000, 99750000) with pad 'D58:1' at (332650000, 99750000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(313600000, 99750000), (332650000, 99750000)]
+INFO: key_placer.py:1035: Routing /c10 pads
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U25:1' at (225365000, 52070000) with pad 'U10:1' at (215840000, 33020000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(225365000, 52070000), (215840000, 42545000)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(215840000, 42545000), (215840000, 33020000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U40:1' at (230127500, 71120000) with pad 'U25:1' at (225365000, 52070000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(230127500, 71120000), (225365000, 66357500)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(225365000, 66357500), (225365000, 52070000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U54:1' at (239652500, 90170000) with pad 'U40:1' at (230127500, 71120000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(239652500, 90170000), (230127500, 80645000)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(230127500, 80645000), (230127500, 71120000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'J1:8' at (84000000, 177570000) with pad 'U63:1' at (237271250, 109220000) using coordinate system rotated by 0 degree(s)
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U63:1' at (237271250, 109220000) with pad 'U54:1' at (239652500, 90170000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(237271250, 109220000), (239652500, 106838750)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(239652500, 106838750), (239652500, 90170000)]
+INFO: key_placer.py:1035: Routing /c6 pads
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U21:1' at (149165000, 52070000) with pad 'U6:1' at (139640000, 33020000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(149165000, 52070000), (139640000, 42545000)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(139640000, 42545000), (139640000, 33020000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U36:1' at (153927500, 71120000) with pad 'U21:1' at (149165000, 52070000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(153927500, 71120000), (149165000, 66357500)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(149165000, 66357500), (149165000, 52070000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U50:1' at (163452500, 90170000) with pad 'U36:1' at (153927500, 71120000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(163452500, 90170000), (153927500, 80645000)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(153927500, 80645000), (153927500, 71120000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U62:1' at (165833750, 109220000) with pad 'U50:1' at (163452500, 90170000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(165833750, 109220000), (163452500, 106838750)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(163452500, 106838750), (163452500, 90170000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'J1:12' at (84000000, 187730000) with pad 'U62:1' at (165833750, 109220000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:1035: Routing /c7 pads
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U22:1' at (168215000, 52070000) with pad 'U7:1' at (158690000, 33020000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(168215000, 52070000), (158690000, 42545000)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(158690000, 42545000), (158690000, 33020000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U37:1' at (172977500, 71120000) with pad 'U22:1' at (168215000, 52070000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(172977500, 71120000), (168215000, 66357500)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(168215000, 66357500), (168215000, 52070000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U51:1' at (182502500, 90170000) with pad 'U37:1' at (172977500, 71120000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(182502500, 90170000), (172977500, 80645000)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(172977500, 80645000), (172977500, 71120000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'J1:11' at (84000000, 185190000) with pad 'U51:1' at (182502500, 90170000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:1035: Routing /c4 pads
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U19:1' at (111065000, 52070000) with pad 'U4:1' at (101540000, 33020000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(111065000, 52070000), (101540000, 42545000)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(101540000, 42545000), (101540000, 33020000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U34:1' at (115827500, 71120000) with pad 'U19:1' at (111065000, 52070000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(115827500, 71120000), (111065000, 66357500)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(111065000, 66357500), (111065000, 52070000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U48:1' at (125352500, 90170000) with pad 'U34:1' at (115827500, 71120000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(125352500, 90170000), (115827500, 80645000)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(115827500, 80645000), (115827500, 71120000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'J1:26' at (89080000, 182650000) with pad 'U48:1' at (125352500, 90170000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:1035: Routing /c5 pads
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U20:1' at (130115000, 52070000) with pad 'U5:1' at (120590000, 33020000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(130115000, 52070000), (120590000, 42545000)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(120590000, 42545000), (120590000, 33020000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U35:1' at (134877500, 71120000) with pad 'U20:1' at (130115000, 52070000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(134877500, 71120000), (130115000, 66357500)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(130115000, 66357500), (130115000, 52070000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U49:1' at (144402500, 90170000) with pad 'U35:1' at (134877500, 71120000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(144402500, 90170000), (134877500, 80645000)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(134877500, 80645000), (134877500, 71120000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'J1:25' at (86540000, 182650000) with pad 'U49:1' at (144402500, 90170000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:1035: Routing /r2 pads
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D16:1' at (51662500, 61650000) with pad 'D17:1' at (75475000, 61650000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(51662500, 61650000), (75475000, 61650000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D17:1' at (75475000, 61650000) with pad 'D18:1' at (94525000, 61650000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(75475000, 61650000), (94525000, 61650000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D18:1' at (94525000, 61650000) with pad 'J1:19' at (99240000, 175030000) using coordinate system rotated by 0 degree(s)
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D18:1' at (94525000, 61650000) with pad 'D19:1' at (113575000, 61650000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(94525000, 61650000), (113575000, 61650000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D19:1' at (113575000, 61650000) with pad 'D20:1' at (132625000, 61650000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(113575000, 61650000), (132625000, 61650000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D20:1' at (132625000, 61650000) with pad 'D21:1' at (151675000, 61650000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(132625000, 61650000), (151675000, 61650000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D21:1' at (151675000, 61650000) with pad 'D22:1' at (170725000, 61650000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(151675000, 61650000), (170725000, 61650000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D22:1' at (170725000, 61650000) with pad 'D23:1' at (189775000, 61650000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(170725000, 61650000), (189775000, 61650000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D23:1' at (189775000, 61650000) with pad 'D24:1' at (208825000, 61650000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(189775000, 61650000), (208825000, 61650000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D24:1' at (208825000, 61650000) with pad 'D25:1' at (227875000, 61650000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(208825000, 61650000), (227875000, 61650000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D25:1' at (227875000, 61650000) with pad 'D26:1' at (246925000, 61650000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(227875000, 61650000), (246925000, 61650000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D26:1' at (246925000, 61650000) with pad 'D27:1' at (265975000, 61650000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(246925000, 61650000), (265975000, 61650000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D27:1' at (265975000, 61650000) with pad 'D28:1' at (285025000, 61650000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(265975000, 61650000), (285025000, 61650000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D28:1' at (285025000, 61650000) with pad 'D29:1' at (308837500, 61650000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(285025000, 61650000), (308837500, 61650000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D29:1' at (308837500, 61650000) with pad 'D30:1' at (332650000, 61650000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(308837500, 61650000), (332650000, 61650000)]
+INFO: key_placer.py:1035: Routing /c15 pads
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U30:1' at (330140000, 52070000) with pad 'U15:1' at (330140000, 33020000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(330140000, 52070000), (330140000, 33020000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U44:1' at (330140000, 71120000) with pad 'U30:1' at (330140000, 52070000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(330140000, 71120000), (330140000, 52070000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U58:1' at (330140000, 90170000) with pad 'U44:1' at (330140000, 71120000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(330140000, 90170000), (330140000, 71120000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U67:1' at (330140000, 109220000) with pad 'U58:1' at (330140000, 90170000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(330140000, 109220000), (330140000, 90170000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'J1:1' at (84000000, 159790000) with pad 'U67:1' at (330140000, 109220000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:1035: Routing /c11 pads
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U26:1' at (244415000, 52070000) with pad 'U11:1' at (234890000, 33020000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(244415000, 52070000), (234890000, 42545000)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(234890000, 42545000), (234890000, 33020000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U41:1' at (249177500, 71120000) with pad 'U26:1' at (244415000, 52070000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(249177500, 71120000), (244415000, 66357500)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(244415000, 66357500), (244415000, 52070000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U55:1' at (258702500, 90170000) with pad 'U41:1' at (249177500, 71120000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(258702500, 90170000), (249177500, 80645000)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(249177500, 80645000), (249177500, 71120000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U64:1' at (261083750, 109220000) with pad 'U55:1' at (258702500, 90170000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(261083750, 109220000), (258702500, 106838750)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(258702500, 106838750), (258702500, 90170000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'J1:7' at (84000000, 175030000) with pad 'U64:1' at (261083750, 109220000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:1035: Routing /c12 pads
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U27:1' at (263465000, 52070000) with pad 'U12:1' at (253940000, 33020000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(263465000, 52070000), (253940000, 42545000)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(253940000, 42545000), (253940000, 33020000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U42:1' at (268227500, 71120000) with pad 'U27:1' at (263465000, 52070000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(268227500, 71120000), (263465000, 66357500)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(263465000, 66357500), (263465000, 52070000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'J1:6' at (84000000, 172490000) with pad 'U42:1' at (268227500, 71120000) using coordinate system rotated by 0 degree(s)
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U42:1' at (268227500, 71120000) with pad 'U56:1' at (284896250, 90170000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(268227500, 71120000), (268227500, 73501250)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(268227500, 73501250), (284896250, 90170000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U56:1' at (284896250, 90170000) with pad 'U65:1' at (292040000, 109220000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(284896250, 90170000), (284896250, 102076250)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(284896250, 102076250), (292040000, 109220000)]
+INFO: key_placer.py:1035: Routing /c3 pads
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U61:1' at (94396250, 109220000) with pad 'J1:27' at (91620000, 182650000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(94396250, 109220000), (94396250, 179873750)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(94396250, 179873750), (91620000, 182650000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U3:1' at (82490000, 33020000) with pad 'U18:1' at (92015000, 52070000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(82490000, 33020000), (82490000, 42545000)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(82490000, 42545000), (92015000, 52070000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U47:1' at (106302500, 90170000) with pad 'U61:1' at (94396250, 109220000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(106302500, 90170000), (106302500, 97313750)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(106302500, 97313750), (94396250, 109220000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U18:1' at (92015000, 52070000) with pad 'U33:1' at (96777500, 71120000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(92015000, 52070000), (92015000, 66357500)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(92015000, 66357500), (96777500, 71120000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U33:1' at (96777500, 71120000) with pad 'U47:1' at (106302500, 90170000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(96777500, 71120000), (96777500, 80645000)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(96777500, 80645000), (106302500, 90170000)]
+INFO: key_placer.py:1035: Routing /c14 pads
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U29:1' at (306327500, 52070000) with pad 'U14:1' at (301565000, 33020000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(306327500, 52070000), (301565000, 47307500)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(301565000, 47307500), (301565000, 33020000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U57:1' at (311090000, 90170000) with pad 'U43:1' at (301565000, 71120000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(311090000, 90170000), (301565000, 80645000)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(301565000, 80645000), (301565000, 71120000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U43:1' at (301565000, 71120000) with pad 'U29:1' at (306327500, 52070000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(301565000, 71120000), (306327500, 66357500)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(306327500, 66357500), (306327500, 52070000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U66:1' at (311090000, 109220000) with pad 'U57:1' at (311090000, 90170000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(311090000, 109220000), (311090000, 90170000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'J1:2' at (84000000, 162330000) with pad 'U66:1' at (311090000, 109220000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:1035: Routing /c13 pads
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U28:1' at (282515000, 52070000) with pad 'U13:1' at (272990000, 33020000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(282515000, 52070000), (272990000, 42545000)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(272990000, 42545000), (272990000, 33020000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'J1:5' at (84000000, 169950000) with pad 'U28:1' at (282515000, 52070000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:1035: Routing /r1 pads
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D1:1' at (46900000, 42600000) with pad 'D2:1' at (65950000, 42600000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(46900000, 42600000), (65950000, 42600000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D2:1' at (65950000, 42600000) with pad 'D3:1' at (85000000, 42600000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(65950000, 42600000), (85000000, 42600000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D4:1' at (104050000, 42600000) with pad 'J1:18' at (99240000, 172490000) using coordinate system rotated by 0 degree(s)
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D3:1' at (85000000, 42600000) with pad 'D4:1' at (104050000, 42600000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(85000000, 42600000), (104050000, 42600000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D4:1' at (104050000, 42600000) with pad 'D5:1' at (123100000, 42600000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(104050000, 42600000), (123100000, 42600000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D5:1' at (123100000, 42600000) with pad 'D6:1' at (142150000, 42600000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(123100000, 42600000), (142150000, 42600000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D6:1' at (142150000, 42600000) with pad 'D7:1' at (161200000, 42600000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(142150000, 42600000), (161200000, 42600000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D7:1' at (161200000, 42600000) with pad 'D8:1' at (180250000, 42600000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(161200000, 42600000), (180250000, 42600000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D8:1' at (180250000, 42600000) with pad 'D9:1' at (199300000, 42600000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(180250000, 42600000), (199300000, 42600000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D9:1' at (199300000, 42600000) with pad 'D10:1' at (218350000, 42600000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(199300000, 42600000), (218350000, 42600000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D10:1' at (218350000, 42600000) with pad 'D11:1' at (237400000, 42600000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(218350000, 42600000), (237400000, 42600000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D11:1' at (237400000, 42600000) with pad 'D12:1' at (256450000, 42600000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(237400000, 42600000), (256450000, 42600000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D12:1' at (256450000, 42600000) with pad 'D13:1' at (275500000, 42600000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(256450000, 42600000), (275500000, 42600000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D13:1' at (275500000, 42600000) with pad 'D14:1' at (304075000, 42600000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(275500000, 42600000), (304075000, 42600000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D14:1' at (304075000, 42600000) with pad 'D15:1' at (332650000, 42600000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(304075000, 42600000), (332650000, 42600000)]
+INFO: key_placer.py:1035: Routing /c9 pads
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U24:1' at (206315000, 52070000) with pad 'U9:1' at (196790000, 33020000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(206315000, 52070000), (196790000, 42545000)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(196790000, 42545000), (196790000, 33020000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U39:1' at (211077500, 71120000) with pad 'U24:1' at (206315000, 52070000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(211077500, 71120000), (206315000, 66357500)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(206315000, 66357500), (206315000, 52070000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U53:1' at (220602500, 90170000) with pad 'U39:1' at (211077500, 71120000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(220602500, 90170000), (211077500, 80645000)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(211077500, 80645000), (211077500, 71120000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'J1:9' at (84000000, 180110000) with pad 'U53:1' at (220602500, 90170000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:1035: Routing /r3 pads
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D31:1' at (54043750, 80700000) with pad 'D32:1' at (80237500, 80700000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(54043750, 80700000), (80237500, 80700000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D33:1' at (99287500, 80700000) with pad 'J1:20' at (99240000, 177570000) using coordinate system rotated by 0 degree(s)
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D32:1' at (80237500, 80700000) with pad 'D33:1' at (99287500, 80700000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(80237500, 80700000), (99287500, 80700000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D33:1' at (99287500, 80700000) with pad 'D34:1' at (118337500, 80700000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(99287500, 80700000), (118337500, 80700000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D34:1' at (118337500, 80700000) with pad 'D35:1' at (137387500, 80700000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(118337500, 80700000), (137387500, 80700000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D35:1' at (137387500, 80700000) with pad 'D36:1' at (156437500, 80700000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(137387500, 80700000), (156437500, 80700000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D36:1' at (156437500, 80700000) with pad 'D37:1' at (175487500, 80700000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(156437500, 80700000), (175487500, 80700000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D37:1' at (175487500, 80700000) with pad 'D38:1' at (194537500, 80700000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(175487500, 80700000), (194537500, 80700000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D38:1' at (194537500, 80700000) with pad 'D39:1' at (213587500, 80700000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(194537500, 80700000), (213587500, 80700000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D39:1' at (213587500, 80700000) with pad 'D40:1' at (232637500, 80700000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(213587500, 80700000), (232637500, 80700000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D40:1' at (232637500, 80700000) with pad 'D41:1' at (251687500, 80700000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(232637500, 80700000), (251687500, 80700000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D41:1' at (251687500, 80700000) with pad 'D42:1' at (270737500, 80700000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(251687500, 80700000), (270737500, 80700000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D42:1' at (270737500, 80700000) with pad 'D43:1' at (304075000, 80700000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(270737500, 80700000), (304075000, 80700000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D43:1' at (304075000, 80700000) with pad 'D44:1' at (332650000, 80700000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(304075000, 80700000), (332650000, 80700000)]
+INFO: key_placer.py:1035: Routing /c1 pads
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U45:1' at (56296250, 90170000) with pad 'U59:1' at (46771250, 109220000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(56296250, 90170000), (56296250, 99695000)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(56296250, 99695000), (46771250, 109220000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U1:1' at (44390000, 33020000) with pad 'U16:1' at (49152500, 52070000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(44390000, 33020000), (44390000, 47307500)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(44390000, 47307500), (49152500, 52070000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U16:1' at (49152500, 52070000) with pad 'U31:1' at (51533750, 71120000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(49152500, 52070000), (49152500, 68738750)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(49152500, 68738750), (51533750, 71120000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U31:1' at (51533750, 71120000) with pad 'U45:1' at (56296250, 90170000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(51533750, 71120000), (51533750, 85407500)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(51533750, 85407500), (56296250, 90170000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U59:1' at (46771250, 109220000) with pad 'J1:23' at (99240000, 185190000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:1035: Routing /c8 pads
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U23:1' at (187265000, 52070000) with pad 'U8:1' at (177740000, 33020000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(187265000, 52070000), (177740000, 42545000)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(177740000, 42545000), (177740000, 33020000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U38:1' at (192027500, 71120000) with pad 'U23:1' at (187265000, 52070000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(192027500, 71120000), (187265000, 66357500)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(187265000, 66357500), (187265000, 52070000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U52:1' at (201552500, 90170000) with pad 'U38:1' at (192027500, 71120000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(201552500, 90170000), (192027500, 80645000)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(192027500, 80645000), (192027500, 71120000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'J1:10' at (84000000, 182650000) with pad 'U52:1' at (201552500, 90170000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:1035: Routing /r5 pads
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D59:1' at (49281250, 118800000) with pad 'D60:1' at (73093750, 118800000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(49281250, 118800000), (73093750, 118800000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D60:1' at (73093750, 118800000) with pad 'D61:1' at (96906250, 118800000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(73093750, 118800000), (96906250, 118800000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D61:1' at (96906250, 118800000) with pad 'J1:22' at (99240000, 182650000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(96906250, 118800000), (96906250, 180316250)]
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(96906250, 180316250), (99240000, 182650000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D61:1' at (96906250, 118800000) with pad 'D62:1' at (168343750, 118800000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(96906250, 118800000), (168343750, 118800000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D62:1' at (168343750, 118800000) with pad 'D63:1' at (239781250, 118800000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(168343750, 118800000), (239781250, 118800000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D63:1' at (239781250, 118800000) with pad 'D64:1' at (263593750, 118800000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(239781250, 118800000), (263593750, 118800000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D64:1' at (263593750, 118800000) with pad 'D65:1' at (294550000, 118800000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(263593750, 118800000), (294550000, 118800000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D65:1' at (294550000, 118800000) with pad 'D66:1' at (313600000, 118800000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(294550000, 118800000), (313600000, 118800000)]
+DEBUG: board_modifier.py:591: Routing at F.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'D66:1' at (313600000, 118800000) with pad 'D67:1' at (332650000, 118800000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (F.Cu): [(313600000, 118800000), (332650000, 118800000)]
+INFO: key_placer.py:1035: Routing /c2 pads
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U46:1' at (87252500, 90170000) with pad 'U60:1' at (70583750, 109220000) using coordinate system rotated by 0 degree(s)
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U2:1' at (63440000, 33020000) with pad 'U17:1' at (72965000, 52070000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(63440000, 33020000), (63440000, 42545000)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(63440000, 42545000), (72965000, 52070000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U17:1' at (72965000, 52070000) with pad 'U32:1' at (77727500, 71120000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(72965000, 52070000), (72965000, 66357500)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(72965000, 66357500), (77727500, 71120000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U32:1' at (77727500, 71120000) with pad 'U46:1' at (87252500, 90170000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(77727500, 71120000), (77727500, 80645000)]
+INFO: board_modifier.py:494: Adding track segment (B.Cu): [(77727500, 80645000), (87252500, 90170000)]
+DEBUG: board_modifier.py:591: Routing at B.Cu layer
+DEBUG: board_modifier.py:608: Netclass: Default, track width: 200000
+INFO: board_modifier.py:674: Routing pad 'U60:1' at (70583750, 109220000) with pad 'J1:24' at (99240000, 187730000) using coordinate system rotated by 0 degree(s)
+INFO: key_placer.py:546: Removing dangling tracks
